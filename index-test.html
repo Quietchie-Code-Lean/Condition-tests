@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning JavaScript - Exercise</title>
+    <link rel="stylesheet" href="./css/template-JS3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-content">
+            <img src="./imgs/javascript-logo-removebg-preview.png" alt="JavaScript Logo" class="logo">
+            <div class="header-text">
+                <h1>Learning JavaScript - Conditions:</h1>
+                <p>Visual practice & notes</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="card">
+            <!-- content -->
+
+            <h2>Conditions - Challenge II:</h2><br>
+            <p>
+                Applying concepts and tools learned so far, solve the following 3 different and independent problems.
+                You will need to use DOM manipulation and else if and else statements and logical operators where appropriate.
+            </p>
+            <br>
+            <h3>1st problem</h3>
+
+            <p>
+                We want to create a web page that allows users to click on an image to toggle a red border around it.
+                When the image is clicked, if it does not have a red border, add one. If it already has a red border, remove it.
+            </p>
+      
+            <br>
+        
+            <!-- Card code block example -->
+            <div class="code-block">
+                <div class="code-header">
+                    <span class="code-title">interactive-border.js</span>
+                </div>
+                <div class="center">
+                    <img src="https://us.123rf.com/450wm/maxkabakov/maxkabakov1606/maxkabakov160603459/58906827-concepto-de-programaci%C3%B3n-red-de-base-de-datos-sobre-fondo-de-muro-de-hormig%C3%B3n-con-textura.jpg?ver=6" alt="Data base border red">
+                </div>
+
+            </div>
+            <br>
+
+            <h3>2nd problem</h3>
+
+            <p>
+                We want to creat a web page that allow require untill 3 stickers from a sticker shop.
+                The user can select the number of stickers they want to buy from each type through an input.
+                If the case the total amount of stickers the user select is over 10, a message should be displayed indicating that they have selected too many stickers.
+                Otherwise, a message should indicate the total number of stickers selected.
+            </p>
+            <br>
+
+            <!-- Card code block example -->
+            <div class="code-block">
+                <div class="code-header">
+                    <span class="code-title">Stickers-shop.js</span>
+                </div>
+                <div class="center">
+                    
+                    <label for="insert-users">Enter expected concurrent Users:</label><br>
+                    <input type="number" id="insert-users"><br>
+
+                    <label for="insert-maximum">Enter maximum number of User per server</label><br>
+                    <input type="number" id="insert-maximum"><br>
+                    <br>
+                    <button id="check-server-btn" class="btn">BUY STICKERS</button>
+                    <br><br>
+                    <div id="output-server"></div>
+
+                </div>
+            </div>
+            <br>
+
+            <h3>3rd problem</h3>
+
+            <p>
+                A page must be built with 3 select elements and options with digits from 1 to 9. When clicking the “Enter” button, the script must check if the password is 911 and, in that case, display a paragraph below the button with the text: "password 1 is correct".
+                If the password is 714, the paragraph should display: "password 2 is correct".
+                If any other value is entered, it should display: "incorrect password".
+            </p>
+            <br>
+
+            <!-- Card code block example -->
+            <div class="code-block">
+                <div class="code-header">
+                    <span class="code-title">Stickers-shop.js</span>
+                </div>
+
+                <select name="" id=""></select>
+                <select name="" id=""></select>
+                <select name="" id=""></select>
+
+                <button>Enter</button>
+
+               
+            </div>
+
+                    <!-- <ol>
+                    
+                        <li>Create the index.html file with the basic structure.</li>
+                        
+                        <li>Add two input fields:
+                        
+                        One for the maximum number of users that a single server can support.
+                        
+                        Another one for the expected number of concurrent users.</li>
+                        
+                        <li>Add a button to perform the calculation (for example: Check capacity).</li>
+                        
+                        <li>
+                            Add the script for the button using the click event:
+                            <ul>
+                                <li>Add the values from both input fields.</li>
+                                <li>Divide the expected number of users by the maximum server capacity and store the result in a variable.</li>
+                                <li>If the result is less than or equal to 1, display a message indicating that one server is enough.</li>
+                                <li>Otherwise, display a message indicating that one server is not enough and that more resources are needed.</li>
+                            </ul>
+                        </li>
+                    </ol> -->
+
+
+                    <!-- <div>
+                        <h3>Test information:</h3>
+                        <pre><code>USER: "Quietschie"</code></pre>
+                        <pre><code>PASSWORD: "QuietschiePassword"</code></pre>
+                                
+                    </div> -->
+
+
+        </section>
+    </main>
+    
+    
+    <footer class="main-footer">
+        <p>Leandro Funes <a href="https://github.com/Quietchie-Code-Lean"><i class="fa-brands fa-square-github fs-xxl"></i></a> Practice file Fullstack_JS G105</p>
+    </footer>
+    
+    
+   <!--  external script  -->
+    <script src="./js/conditions-test.js"></script>
+
+
+</body>
+</html>
