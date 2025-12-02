@@ -1,3 +1,5 @@
+/* RedBorder exercise */
+
 let imgBorder = document.querySelector("#redBorder");
 
 imgBorder.addEventListener('click', function(){
