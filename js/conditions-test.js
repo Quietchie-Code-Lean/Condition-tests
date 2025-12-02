@@ -28,3 +28,9 @@ buySticker.addEventListener('click', function(){
     };
     
 });
+
+/* ----------- password checked ----------  */
+
+let digit1 = document.querySelector("#digit1");
+let digit2 = document.querySelector("#digit2");
+let digit3 = document.querySelector("#digit3");
