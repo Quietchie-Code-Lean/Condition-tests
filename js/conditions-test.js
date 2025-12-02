@@ -34,3 +34,21 @@ buySticker.addEventListener('click', function(){
 let digit1 = document.querySelector("#digit1");
 let digit2 = document.querySelector("#digit2");
 let digit3 = document.querySelector("#digit3");
+
+let displayPassword = document.querySelector("#displayPassword");
+let checkPassword = document.querySelector("#checkPassword");
+
+const password1 = 911;
+const password2 = 714;
+
+checkPassword.addEventListener('click', function(){
+    let verify = digit1.value + digit2.value + digit3.value;
+    if(Number(verify) === password1){
+        displayPassword.innerHTML = "Password 1 is correct";
+    }else if(Number(verify) === password2){
+        displayPassword.innerHTML = "Password 2 is correct";
+    }else{
+        displayPassword.innerHTML = "Incorrect Password";
+    };
+
+});
