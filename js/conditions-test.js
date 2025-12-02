@@ -18,9 +18,9 @@ let sticker3 = document.querySelector("#sticker3");
 let buySticker = document.querySelector("#checkStickers");
 let answerP = document.querySelector("#stickersAnswer");
 
-let totalStickers = number(sticker1.value) + number(sticker2.value) + number(sticker3.value);
 
 buySticker.addEventListener('click', function(){
+    let totalStickers = Number(sticker1.value) + Number(sticker2.value) + Number(sticker3.value);
     if(totalStickers <= 10){
         answerP.innerHTML = `You have ${totalStickers} stickers`
     }else{
